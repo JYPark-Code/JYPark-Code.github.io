@@ -1,12 +1,15 @@
 "use client";
 
 // ============================================================================
-// /showcase — scroll-choreography PROTOTYPE (2026 direction).
-// Isolated from the locked live design (/). Purpose: prove the "slide" feel —
-// a single scroll that flies through three scenes with the background morphing
-// between them, and the project reel moving HORIZONTALLY as you scroll DOWN.
-// Netflix framing (Browse/▶/poster/track) is intentionally dropped for an
-// editorial magazine-spread language. Reuses the brand tokens from globals.css
+// /showcase — the scroll-choreography EDITION of the same portfolio.
+// Not a prototype and not a replacement: it is the identical content (same
+// PROJECTS / MILESTONES / CERTS data) re-interpreted through a second visual
+// language, shown to demonstrate that the same material can be read a
+// completely different way. The "slide" feel is the point — a single scroll
+// that flies through the scenes with the background morphing between them, and
+// the project reel moving HORIZONTALLY as you scroll DOWN. Netflix framing
+// (Browse/▶/poster/track) is intentionally dropped for an editorial
+// magazine-spread language. Reuses the brand tokens from globals.css
 // (--grad, --mono, --sans, pastel PAS) so it stays coherent with the site DNA.
 // ============================================================================
 
@@ -53,7 +56,7 @@ export default function ShowcasePage() {
       <Starfield />
       <AmbientBackdrop progress={bgShift} reduce={!!reduce} />
       <ScrollRail progress={scrollYProgress} />
-      <PrototypeTag />
+      <EditionTag />
       <div className={styles.prefs}>
         <VisitorCount variant="nav" />
         <PrefToggles />
@@ -69,10 +72,10 @@ export default function ShowcasePage() {
 
       <footer className={styles.foot}>
         <div className={styles.footLeft}>
-          <span className="mono">Prototype · scroll-choreography direction</span>
+          <span className="mono">Same content · scroll-choreography edition</span>
         </div>
         <Link href="/" className={styles.backLink}>
-          ← <T en="Previous version" ko="이전 버전 사이트" />
+          ← <T en="Classic edition" ko="클래식 에디션" />
         </Link>
       </footer>
     </main>
@@ -110,11 +113,13 @@ function ScrollRail({ progress }: { progress: MotionValue<number> }) {
   );
 }
 
-function PrototypeTag() {
+// Corner badge naming this route as the alternate reading of the same content,
+// so a visitor arriving here never mistakes it for a half-finished experiment.
+function EditionTag() {
   return (
-    <div className={styles.protoTag}>
+    <div className={styles.editionTag}>
       <span className={styles.dot} />
-      <span className="mono">SHOWCASE · v6 prototype</span>
+      <span className="mono">SHOWCASE · scroll edition</span>
     </div>
   );
 }

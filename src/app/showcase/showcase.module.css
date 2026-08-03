@@ -1,5 +1,5 @@
 /* ============================================================================
-   /showcase prototype styles — scoped CSS Module (does NOT touch the locked
+   /showcase edition styles — scoped CSS Module (does NOT touch the locked
    globals.css design). Reuses brand tokens (--grad, --mono, --sans, --bg…)
    which are defined globally in globals.css :root.
    ============================================================================ */
@@ -67,7 +67,7 @@
   background: radial-gradient(120% 80% at 50% -10%, transparent 40%, rgba(244, 244, 242, 0.85) 100%);
 }
 
-/* ---- chrome: rail + prototype tag ------------------------------------- */
+/* ---- chrome: rail + edition tag ---------------------------------------- */
 .rail {
   position: fixed;
   top: 18vh;
@@ -91,7 +91,7 @@
   }
 }
 
-.protoTag {
+.editionTag {
   position: fixed;
   top: 1.1rem;
   left: max(1.1rem, 2.4vw);
@@ -1422,7 +1422,7 @@
 }
 
 @media (max-width: 520px) {
-  .protoTag {
+  .editionTag {
     font-size: 0.6rem;
     letter-spacing: 0.1em;
     padding: 0.35rem 0.6rem;
