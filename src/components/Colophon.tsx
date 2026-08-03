@@ -5,7 +5,7 @@ import { T } from "./T";
 import { useDialog } from "./useDialog";
 
 /**
- * Footer colophon: the "built with Claude Code + AI Dev Toolkit" line is a
+ * Footer colophon: the "built with Claude Code + JYForge" line is a
  * button that opens a short, honest story of how this site was actually built.
  * Turns the AI-tooling claim into evidence the reviewer is already standing in.
  */
@@ -21,8 +21,8 @@ export default function Colophon() {
         title="How this site was built"
       >
         <T
-          en="© 2026 Ji Yong Park · designed & built with Claude Code + my own AI Dev Toolkit"
-          ko="© 2026 박지용 · Claude Code와 직접 만든 AI Dev Toolkit으로 제작"
+          en="© 2026 Ji Yong Park · designed & built with Claude Code + JYForge, my own AI dev toolkit"
+          ko="© 2026 박지용 · Claude Code와 직접 만든 AI 개발 툴킷 JYForge로 제작"
         />
         <span className="foot-colophon-hint" aria-hidden="true">
           {" ⓘ"}
@@ -51,8 +51,8 @@ function ColophonModal({ onClose }: { onClose: () => void }) {
             </h3>
             <p className="lede">
               <T
-                en="Designed and built in a human-directed pair with Claude Code (Opus), run through my own AI Dev Toolkit. I make the calls; the agent does the typing — against a strict verification loop, not a vibe."
-                ko="제가 방향을 잡고 Claude Code(Opus)와 페어로, 직접 만든 AI Dev Toolkit을 얹어 설계·구현했습니다. 판단은 제가, 타이핑은 에이전트가 — 감이 아니라 엄격한 검증 루프 위에서."
+                en="Designed and built in a human-directed pair with Claude Code (Opus), run through JYForge — my own AI dev toolkit. I make the calls; the agent does the typing — against a strict verification loop, not a vibe."
+                ko="제가 방향을 잡고 Claude Code(Opus)와 페어로, 직접 만든 AI 개발 툴킷 JYForge를 얹어 설계·구현했습니다. 판단은 제가, 타이핑은 에이전트가 — 감이 아니라 엄격한 검증 루프 위에서."
               />
             </p>
 
@@ -68,8 +68,8 @@ function ColophonModal({ onClose }: { onClose: () => void }) {
               </li>
               <li>
                 <T
-                  en="The AI Dev Toolkit captures read-only project knowledge and serves it in small slices, so sessions start informed instead of re-reading the whole repo."
-                  ko="AI Dev Toolkit이 읽기 전용으로 프로젝트 지식을 캡처해 작은 단위로 제공해, 세션이 레포 전체를 다시 읽는 대신 맥락을 갖고 시작합니다."
+                  en="JYForge captures read-only project knowledge and serves it in small slices, so sessions start informed instead of re-reading the whole repo."
+                  ko="JYForge가 읽기 전용으로 프로젝트 지식을 캡처해 작은 단위로 제공해, 세션이 레포 전체를 다시 읽는 대신 맥락을 갖고 시작합니다."
                 />
               </li>
               <li>
@@ -91,7 +91,7 @@ function ColophonModal({ onClose }: { onClose: () => void }) {
             </h4>
             <div className="tags">
               <span className="tag">Claude Code (Opus)</span>
-              <span className="tag">AI Dev Toolkit</span>
+              <span className="tag">JYForge</span>
               <span className="tag">Next.js 16</span>
               <span className="tag">chrome-devtools MCP</span>
               <span className="tag">Obsidian memory</span>
