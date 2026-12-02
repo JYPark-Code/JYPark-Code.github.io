@@ -68,8 +68,8 @@ function ColophonModal({ onClose }: { onClose: () => void }) {
               </li>
               <li>
                 <T
-                  en="JYForge captures read-only project knowledge and serves it in small slices, so sessions start informed instead of re-reading the whole repo."
-                  ko="JYForge가 읽기 전용으로 프로젝트 지식을 캡처해 작은 단위로 제공해, 세션이 레포 전체를 다시 읽는 대신 맥락을 갖고 시작합니다."
+                  en="JYForge's verification discipline is injected at the start of every session, so the rules are always loaded instead of waiting to be looked up."
+                  ko="JYForge의 검증 규율이 매 세션 시작에 주입되어, 규칙을 찾아볼 때까지 기다리지 않고 항상 로드돼 있습니다."
                 />
               </li>
               <li>
@@ -80,8 +80,8 @@ function ColophonModal({ onClose }: { onClose: () => void }) {
               </li>
               <li>
                 <T
-                  en="An Obsidian-based memory persists decisions and preferences across sessions."
-                  ko="Obsidian 기반 메모리가 결정과 선호를 세션 간에 이어줍니다."
+                  en="Claude Code's file memory carries decisions and preferences across sessions."
+                  ko="Claude Code 파일 메모리가 결정과 선호를 세션 간에 이어줍니다."
                 />
               </li>
             </ul>
@@ -94,7 +94,7 @@ function ColophonModal({ onClose }: { onClose: () => void }) {
               <span className="tag">JYForge</span>
               <span className="tag">Next.js 16</span>
               <span className="tag">chrome-devtools MCP</span>
-              <span className="tag">Obsidian memory</span>
+              <span className="tag">Claude Code memory</span>
               <span className="tag">Framer Motion</span>
             </div>
 

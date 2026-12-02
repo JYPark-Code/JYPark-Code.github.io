@@ -88,7 +88,7 @@ export interface CurrentlyItem {
 
 export const CURRENTLY: CurrentlyItem[] = [
   { en: "Backend & full-stack at a B2B hosting company", ko: "B2B 호스팅사에서 백엔드 · 풀스택" },
-  { en: "Building JYForge, my own AI dev toolkit, and running it on company work", ko: "개인 AI 개발 툴킷 JYForge 제작 · 회사 프로젝트에 적용 중" },
+  { en: "Running AI-assisted dev on company work with JYForge's lessons: session-start rules, file memory, Codex cross-review", ko: "JYForge에서 남긴 방식(세션 시작 규율·파일 메모리·Codex 교차 검증)으로 회사 업무에 AI 개발 적용 중" },
   { en: "Open to interesting problems", ko: "흥미로운 문제에 열려 있음" },
 ];
 
