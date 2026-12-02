@@ -728,9 +728,9 @@ const PROOF_STATS: { k: string; en: string; ko: string; src: string }[] = [
     src: "AI Chatbot · RAG",
   },
   {
-    k: "3 weeks",
-    en: "Marketing site, no-code CMS, commerce admin",
-    ko: "마케팅 사이트 · 노코드 CMS · 커머스 admin",
+    k: "4,000+",
+    en: "Automated tests on a VPS ops platform, built solo",
+    ko: "단독으로 만든 VPS 운영 플랫폼의 자동화 테스트",
     src: "Hhosting · solo",
   },
 ];
