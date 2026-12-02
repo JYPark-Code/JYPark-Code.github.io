@@ -406,8 +406,9 @@
   @media(max-width:600px){.certs-head{flex-wrap:wrap;}}
   .cert-badge{flex:0 0 auto;width:104px;display:flex;flex-direction:column;align-items:center;gap:0.4rem;text-align:center;transition:transform .25s var(--ease);margin-top:0.2rem;}
   .cert-badge:hover{transform:translateY(-4px) rotate(-2deg);}
-  .cert-badge img{width:104px;height:auto;border-radius:12px;border:1px solid var(--line-2);display:block;}
-  .cert-badge .cb-cap{font-family:var(--mono);font-size:0.6rem;color:var(--faint);letter-spacing:0.02em;}
+  .cert-badge img{width:104px;height:auto;aspect-ratio:544/780;object-fit:cover;border-radius:12px;border:1px solid var(--line-2);display:block;}
+  .cert-badge .cb-cap{width:100%;font-family:var(--mono);font-size:0.6rem;line-height:1.45;color:var(--faint);letter-spacing:0.02em;white-space:nowrap;}
+  .cert-badge .cb-cap b{display:block;}
   .cert-cols{column-count:3;column-gap:clamp(1.75rem,3.5vw,3.5rem);padding:2.2rem clamp(1.25rem,4vw,3.5rem) 0;}
   @media(max-width:1000px){.cert-cols{column-count:2;}}
   @media(max-width:600px){.cert-cols{column-count:1;}}

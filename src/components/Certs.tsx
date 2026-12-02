@@ -65,7 +65,6 @@ export default function Certs() {
               <img src={b.src} alt={b.alt} loading="lazy" />
               <span className="cb-cap">
                 <b>{b.title}</b>
-                <br />
                 {b.sub}
               </span>
             </a>

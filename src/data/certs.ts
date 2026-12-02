@@ -99,15 +99,15 @@ export const CERT_BADGES: CertBadge[] = [
   {
     src: "/inflearn-master.png",
     alt: "Inflearn 2025 annual recap, Master grade",
-    title: "Inflearn 2025 recap",
+    title: "Inflearn 2025",
     sub: "Master · 76h 53m",
     url: "https://www.inflearn.com",
   },
   {
     src: "/axwar-1-top10-thumb.jpg",
     alt: "AX 인재전쟁 Online round 1 (Samil PwC task), top 10% of 2,916 participants",
-    title: "AX 인재전쟁 1회차",
-    sub: "Top 10% · 2,916명",
+    title: "AX 인재전쟁",
+    sub: "Top 10% · 1회차",
     url: "/axwar-1-top10.png",
   },
 ];
