@@ -84,12 +84,30 @@ export const CERTS_COURSES: CertGroup[] = [
   },
 ];
 
-// The cute Inflearn 2025 annual badge (top "Master" grade by study hours) —
-// tucked into the section as a small easter egg.
-export const INFLEARN_BADGE = {
-  src: "/inflearn-master.png",
-  recap: "Inflearn 2025 recap",
-  grade: "Master",
-  hours: "76h 53m",
-  url: "https://www.inflearn.com",
-};
+// Small badges beside the section heading: the cute Inflearn 2025 annual
+// badge (top "Master" grade by study hours) and the AX 인재전쟁 Top 10% card.
+// `src` is a small thumbnail; `url` opens the full image or the source site.
+export interface CertBadge {
+  src: string;
+  alt: string;
+  title: string;
+  sub: string;
+  url: string;
+}
+
+export const CERT_BADGES: CertBadge[] = [
+  {
+    src: "/inflearn-master.png",
+    alt: "Inflearn 2025 annual recap, Master grade",
+    title: "Inflearn 2025 recap",
+    sub: "Master · 76h 53m",
+    url: "https://www.inflearn.com",
+  },
+  {
+    src: "/axwar-1-top10-thumb.jpg",
+    alt: "AX 인재전쟁 Online round 1 (Samil PwC task), top 10% of 2,916 participants",
+    title: "AX 인재전쟁 1회차",
+    sub: "Top 10% · 2,916명",
+    url: "/axwar-1-top10.png",
+  },
+];

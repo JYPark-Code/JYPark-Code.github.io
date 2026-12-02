@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CERTS_MAIN, CERTS_COURSES, INFLEARN_BADGE, type CertGroup, type CertItem } from "@/data/certs";
+import { CERTS_MAIN, CERTS_COURSES, CERT_BADGES, type CertGroup, type CertItem } from "@/data/certs";
 
 function Row({ it }: { it: CertItem }) {
   const inner = (
@@ -51,21 +51,26 @@ export default function Certs() {
           <h2>Credentials &amp; learning.</h2>
           <p>The essentials up top. My online-course certificates are folded in below.</p>
         </div>
-        <a
-          className="cert-badge reveal"
-          href={INFLEARN_BADGE.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          title={`${INFLEARN_BADGE.recap} · ${INFLEARN_BADGE.grade} · ${INFLEARN_BADGE.hours}`}
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={INFLEARN_BADGE.src} alt="Inflearn 2025 annual recap, Master grade" loading="lazy" />
-          <span className="cb-cap">
-            <b>{INFLEARN_BADGE.recap}</b>
-            <br />
-            {INFLEARN_BADGE.grade} · {INFLEARN_BADGE.hours}
-          </span>
-        </a>
+        <div className="cert-badges reveal">
+          {CERT_BADGES.map((b) => (
+            <a
+              className="cert-badge"
+              key={b.src}
+              href={b.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={`${b.title} · ${b.sub}`}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={b.src} alt={b.alt} loading="lazy" />
+              <span className="cb-cap">
+                <b>{b.title}</b>
+                <br />
+                {b.sub}
+              </span>
+            </a>
+          ))}
+        </div>
       </div>
 
       <div className="cert-cols cert-main-cols reveal">
