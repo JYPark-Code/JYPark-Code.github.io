@@ -25,6 +25,17 @@ export const CERTS_MAIN: CertGroup[] = [
     ],
   },
   {
+    label: "Awards",
+    items: [
+      {
+        name: "AX 인재전쟁 Online 1회차 · 삼일PwC 과제 · Top 10% (of 2,916)",
+        year: "2026",
+        url: "/axwar-1-top10.png",
+      },
+      { name: "AX 인재전쟁 · 7월 · Top ~10% (of ~5,300) · groupby ‘AI 핵심인재’", year: "2026" },
+    ],
+  },
+  {
     label: "Programs & Mentoring",
     items: [
       { name: "Woowacourse 8th · Pre-course", year: "2025" },

@@ -1101,12 +1101,12 @@ export const MILESTONES: Milestone[] = [
     en: {
       tag: "Mentoring",
       title: "Codeit · LLM Product Mentor",
-      desc: "Mentoring LLM product building (part-time) · since July 2026.",
+      desc: "Mentored LLM product building · one-month part-time role, Aug 2026.",
     },
     ko: {
       tag: "멘토링",
       title: "코드잇 · LLM 프로덕트 멘토",
-      desc: "LLM 프로덕트 만들기 멘토링(파트타임) · 2026년 7월부터.",
+      desc: "LLM 프로덕트 만들기 멘토링 · 2026년 8월, 1개월 아르바이트.",
     },
   },
   {
